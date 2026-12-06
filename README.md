@@ -17,7 +17,6 @@ I am a Software Engineer currently at **CDK Global**, specializing in designing 
 - 📫 **Reach me at:** [chourasiya.ashish0501@gmail.com](mailto:chourasiya.ashish0501@gmail.com) | [LinkedIn](https://linkedin.com)
 
 ---
-
 ### 🛠️ Tech Stack
 
 **Languages**  
@@ -49,6 +48,7 @@ I am a Software Engineer currently at **CDK Global**, specializing in designing 
 ![MongoDB](https://shields.io)
 ![Grafana](https://shields.io)
 ![Prometheus](https://shields.io)
+
 
 ---
 
