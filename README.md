@@ -19,8 +19,6 @@ I am a Software Engineer currently at **CDK Global**, specializing in designing 
 ---
 ### 🛠️ Tech Stack
 
-### 🛠️ Tech Stack
-
 | Category | Technologies |
 | :--- | :--- |
 | **Languages** | `Java` `TypeScript` `JavaScript` `Python` |
