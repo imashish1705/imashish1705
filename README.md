@@ -19,35 +19,17 @@ I am a Software Engineer currently at **CDK Global**, specializing in designing 
 ---
 ### 🛠️ Tech Stack
 
-**Languages**  
-![Java](https://shields.io)
-![TypeScript](https://shields.io)
-![JavaScript](https://shields.io)
-![Python](https://shields.io)
+### 🛠️ Tech Stack
 
-**Backend & Messaging**  
-![Spring Boot](https://shields.io)
-![Apache Kafka](https://shields.io)
-![REST API](https://shields.io)
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | `Java` `TypeScript` `JavaScript` `Python` |
+| **Backend & Messaging** | `Spring Boot` `Apache Kafka` `REST APIs` |
+| **Frontend** | `React` `Redux Toolkit` |
+| **AI & LLM** | `RAG Pipelines` `Agentic AI` `Databricks` |
+| **Databases & Cloud** | `AWS` `Docker` `Kubernetes` `PostgreSQL` `Redis` `MongoDB` |
+| **Observability** | `Grafana` `Prometheus` |
 
-**Frontend**  
-![React](https://shields.io)
-![Redux](https://shields.io)
-
-**AI & LLM**  
-![RAG](https://shields.io)
-![Agentic AI](https://shields.io)
-![Databricks](https://shields.io)
-
-**Databases, Cloud & Observability**  
-![AWS](https://shields.io)
-![Docker](https://shields.io)
-![Kubernetes](https://shields.io)
-![PostgreSQL](https://shields.io)
-![Redis](https://shields.io)
-![MongoDB](https://shields.io)
-![Grafana](https://shields.io)
-![Prometheus](https://shields.io)
 
 
 ---
