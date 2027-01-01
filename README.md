@@ -26,7 +26,7 @@ I am a Software Engineer currently at **CDK Global**, specializing in designing 
 | **Frontend** | `React` `Redux Toolkit` |
 | **AI & LLM** | `RAG Pipelines` `Agentic AI` `Databricks` |
 | **Databases & Cloud** | `AWS` `Docker` `Kubernetes` `PostgreSQL` `Redis` `MongoDB` |
-| **Observability** | `Grafana` `Prometheus` | Opensearch
+| **Observability** | `Grafana` `Prometheus` `Opensearch` |
 
 
 
